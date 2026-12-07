@@ -4,13 +4,11 @@
 
 ## پیش‌نیازها
 
-| ابزار | نسخه |
-|---|---|
-| JDK | ۲۱ |
-| apktool | ۳٫۰٫۳ |
-| Android build-tools | ۳۵ |
-| Android platform (`android.jar`) | ۳۵ |
-| Python | ۳٫۱۰+ (اسکریپت پچ) |
+- **JDK ۲۱**
+- **apktool ۳٫۰٫۳**
+- **Android build-tools ۳۵**
+- **Android platform ۳۵** (`android.jar`)
+- **Python ۳٫۱۰+**
 
 ## ساخت
 
@@ -22,8 +20,7 @@ cd source
 
 اسکریپت این کارها را انجام می‌کند:
 
-1. `tools/patch_smali.py` — تضمین می‌کند فایل `GameActivity.smali` **دست‌نخورده** بماند
-   (همان نسخهٔ اصلی بازی؛ هیچ قلابی در استارت بازی نیست).
+1. `tools/patch_smali.py` — `GameActivity.smali` را دست‌نخورده نگه می‌دارد.
 2. `javac` روی `src/org/stronghold/port/*.java` با `android.jar`.
 3. `d8` برای ساخت `classes.dex`.
 4. `apktool b` روی درخت دیکدشده.
