@@ -22,11 +22,9 @@
 
 </div>
 
-<div align="center">
-
-[نصب](#install) · [دیتا](#data) · [دوبله](#dubbing) · [چندنفره](#multiplayer) · [تصاویر](#gallery) · [مشکلات](#problems) · [ساخت از سورس](#build)
-
-</div>
+<p align="center">
+<a href="#install">نصب</a> &nbsp;·&nbsp; <a href="#data">دیتا</a> &nbsp;·&nbsp; <a href="#dubbing">دوبله</a> &nbsp;·&nbsp; <a href="#multiplayer">چندنفره</a> &nbsp;·&nbsp; <a href="#gallery">تصاویر</a> &nbsp;·&nbsp; <a href="#problems">مشکلات</a> &nbsp;·&nbsp; <a href="#build">ساخت از سورس</a>
+</p>
 
 <br>
 
@@ -160,30 +158,21 @@ ZIP را در حافظهٔ گوشی اکسترکت کن. داخلش یک پوش�
 <a name="gallery"></a>
 <div align="center"><img src="assets/sec-gallery.png" width="100%" alt="تصاویر"></div>
 
-<div align="center">
+<p align="center"><b>منوی اصلی بازی — کامل فارسی</b></p>
+<div align="center"><img src="screenshots/ingame-mainmenu.jpg" width="100%" alt="منوی اصلی فارسی"></div>
 
-**منوی اصلی بازی — کامل فارسی**
+<p align="center"><b>نبرد و منوی تنظیمات فارسی</b></p>
+<div align="center"><img src="screenshots/ingame-battle.jpg" width="100%" alt="نبرد فارسی"></div>
 
-<img src="screenshots/ingame-mainmenu.jpg" width="100%" alt="منوی اصلی فارسی">
+<div align="center"><img src="screenshots/ingame-settings.jpg" width="100%" alt="تنظیمات فارسی"></div>
 
-**نبرد، نقشه و منوی تنظیمات فارسی**
+<p align="center"><b>رابط بازی با ترجمهٔ کامل</b></p>
+<div align="center"><img src="screenshots/ingame-hud.jpg" width="100%" alt="HUD فارسی"></div>
 
-<img src="screenshots/ingame-battle.jpg" width="100%" alt="نبرد فارسی">
+<div align="center"><img src="screenshots/ingame-maps.jpg" width="100%" alt="انتخاب نقشه"></div>
 
-<img src="screenshots/ingame-settings.jpg" width="100%" alt="تنظیمات فارسی">
-
-**رابط بازی با ترجمهٔ کامل**
-
-<img src="screenshots/ingame-hud.jpg" width="100%" alt="HUD فارسی">
-
-<img src="screenshots/ingame-maps.jpg" width="100%" alt="انتخاب نقشه">
-
-**لانچر فارسی**
-
-<img src="screenshots/launcher-persian.jpg" width="49%" alt="لانچر">
-<img src="screenshots/launcher-cards.jpg" width="49%" alt="کارت‌های لانچر">
-
-</div>
+<p align="center"><b>لانچر فارسی</b></p>
+<div align="center"><img src="screenshots/launcher-persian.jpg" width="49%" alt="لانچر"> <img src="screenshots/launcher-cards.jpg" width="49%" alt="کارت‌های لانچر"></div>
 
 ---
 
