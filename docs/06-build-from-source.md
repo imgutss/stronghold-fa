@@ -43,13 +43,11 @@ java -cp cls org.stronghold.port.MapModeTest
 
 ## ساختار کد
 
-| فایل | کار |
-|---|---|
-| `LauncherExtras.java` | کارت‌های لانچر (فارسی، دوبله، نقشه، اتاق آنلاین) |
-| `Dubbing.java` / `DubbingActivity.java` | نصب‌کنندهٔ بستهٔ دوبله |
-| `SpeechGuard.java` | نگهبان صدا، هم‌قالب‌سازی، تشخیص کرش |
-| `Wav.java` | خواندن/نوشتن WAV (IMA/MS-ADPCM/G.711/PCM) |
-| `FullMap.java` / `MapMode.java` | محاسبات «دید نقشه» (در این نسخه غیرفعال) |
-| `Theme.java` / `GameFiles.java` / `PersianPack.java` | استاب‌های کامپایل (بسته‌بندی نمی‌شوند) |
+- `LauncherExtras.java` — کارت‌های لانچر
+- `Dubbing.java` / `DubbingActivity.java` — نصب‌کنندهٔ بستهٔ دوبله
+- `SpeechGuard.java` — هم‌قالب‌سازی صدا و گزارش خطا
+- `Wav.java` — خواندن/نوشتن WAV (IMA/MS-ADPCM/G.711/PCM)
+- `FullMap.java` / `MapMode.java` — محاسبات نقشه
+- `Theme.java` / `GameFiles.java` / `PersianPack.java` — استاب کامپایل
 
 </div>
