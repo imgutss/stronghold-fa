@@ -6,11 +6,11 @@
 
 <div align="center">
 
-<a href="https://github.com/imgutss/stronghold-fa/releases/latest"><img src="https://img.shields.io/github/v/release/imgutss/stronghold-fa?style=for-the-badge&label=%D8%A2%D8%AE%D8%B1%DB%8C%D9%86%20%D9%86%D8%B3%D8%AE%D9%87&color=c9962f&labelColor=1a120d" alt="release"></a>
-<a href="https://github.com/imgutss/stronghold-fa/releases"><img src="https://img.shields.io/github/downloads/imgutss/stronghold-fa/total?style=for-the-badge&label=%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF&color=c9962f&labelColor=1a120d" alt="downloads"></a>
+<a href="https://github.com/imgutss/stronghold-fa/releases/latest"><img src="https://img.shields.io/github/v/release/imgutss/stronghold-fa?style=for-the-badge&color=c9962f&labelColor=1a120d" alt="release"></a>
+<a href="https://github.com/imgutss/stronghold-fa/releases"><img src="https://img.shields.io/github/downloads/imgutss/stronghold-fa/total?style=for-the-badge&color=c9962f&labelColor=1a120d" alt="downloads"></a>
 <img src="https://img.shields.io/badge/Android-9%2B-3ddc84?style=for-the-badge&labelColor=1a120d" alt="android">
-<img src="https://img.shields.io/badge/%D9%81%D8%A7%D8%B1%D8%B3%DB%8C-%DA%A9%D8%A7%D9%85%D9%84-c9962f?style=for-the-badge&labelColor=1a120d" alt="farsi">
-<img src="https://img.shields.io/badge/License-MIT-c9962f?style=for-the-badge&labelColor=1a120d" alt="license">
+<img src="https://img.shields.io/badge/Persian-Full-c9962f?style=for-the-badge&labelColor=1a120d" alt="persian">
+<img src="https://img.shields.io/badge/License-MIT-8b949e?style=for-the-badge&labelColor=1a120d" alt="license">
 
 </div>
 
