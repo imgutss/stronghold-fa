@@ -27,7 +27,7 @@ Firefly Studios است و بازتوزیعشان مجاز نیست. باید ی�
 
 | فایل | حجم | لینک |
 |---|---|---|
-| `Stronghold Crusader & Extreme HD english Android.zip` | ۶۴۱ مگابایت (۶۷۲٫۳ مگابایت بایت) | **[دانلود از گوگل‌درایو](https://drive.google.com/file/d/1-Vo5HEpCMImK0ApywGxFQvuwk-GNnbrK/view)** |
+| `Stronghold Crusader & Extreme HD english Android.zip` | ۶۷۲ مگابایت (۶۴۱ MiB) | **[دانلود از گوگل‌درایو](https://drive.google.com/file/d/1-Vo5HEpCMImK0ApywGxFQvuwk-GNnbrK/view)** |
 
 > 💡 فایل بزرگ است؛ گوگل‌درایو ممکن است صفحهٔ «این فایل را نمی‌توان ویروس‌یابی کرد» نشان دهد —
 > گزینهٔ **Download anyway** را بزن.

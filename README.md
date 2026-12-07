@@ -70,7 +70,7 @@
 | فایل | حجم | توضیح |
 |---|---|---|
 | **[Stronghold-FA-1.0.0.apk](https://github.com/imgutss/stronghold-fa/releases/latest/download/Stronghold-FA-1.0.0.apk)** | ۵۷ مگابایت | لانچر فارسی + فارسی‌سازی + دوبلهٔ کوتاه |
-| **[دیتای بازی (ZIP)](https://drive.google.com/file/d/1-Vo5HEpCMImK0ApywGxFQvuwk-GNnbrK/view)** | ۶۴۱ مگابایت | دیتای انگلیسی اصلی — از گوگل‌درایو · [راهنمای نصب](docs/02-game-data.md) |
+| **[دیتای بازی (ZIP)](https://drive.google.com/file/d/1-Vo5HEpCMImK0ApywGxFQvuwk-GNnbrK/view)** | ۶۷۲ مگابایت | دیتای انگلیسی اصلی — از گوگل‌درایو · [راهنمای نصب](docs/02-game-data.md) |
 | **بستهٔ دوبلهٔ کامل** | متغیر | از [err0r.ir](https://err0r.ir) — [راهنما](docs/03-persian-dubbing.md) |
 
 **تأیید صحت فایل (SHA-256):**
