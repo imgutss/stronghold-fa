@@ -6,7 +6,7 @@
 **نسخه ۱٫۰٫۰**
 
 [![Release](https://img.shields.io/github/v/release/imgutss/stronghold-fa?style=for-the-badge&color=e2b04a&label=release)](https://github.com/imgutss/stronghold-fa/releases/latest)
-[![Platform](https://img.shields.io/badge/Android-9%2B%20%7C%20arm64-3ddc84?style=for-the-badge&logo=android&logoColor=white)](#-پیش‌نیازها)
+[![Platform](https://img.shields.io/badge/Android-9%2B%20%7C%20arm64-3ddc84?style=for-the-badge&logo=android&logoColor=white)](docs/01-install.md)
 [![Language](https://img.shields.io/badge/فارسی-کامل-e2b04a?style=for-the-badge)](#-چه-چیزی-فارسی-شده)
 [![Size](https://img.shields.io/badge/APK-57%20MB-4c9be8?style=for-the-badge)](#-دانلود)
 [![License](https://img.shields.io/badge/code-MIT-9cf?style=for-the-badge)](#-لایسنس)
@@ -229,13 +229,13 @@ cd source
 source/
 ├── src/org/stronghold/port/     کد جاوا (لانچر، نگهبان صدا، نصب دوبله، ابزار نقشه)
 ├── smali-v3/                    اسنپ‌شات smali بازی (دست‌نخورده)
-├── test/org/stronghold/port/    ۷۴ تست JVM (صدا + نقشه)
+├── test/org/stronghold/port/    بیش از ۷۰ بررسی خودکار (صدا + نقشه)
 ├── tools/patch_smali.py         تضمین دست‌نخورده‌ماندن GameActivity
 └── build.sh                     اسکریپت ساخت امضاشده
 ```
 
 - کد کلید امضا **در ریپو نیست** (امنیت).
-- تست‌ها: `SpeechGuardTest` (۶۳ بررسی) + `MapModeTest` (۱۱ بررسی) — همه PASS.
+- تست‌ها: `SpeechGuardTest` (نگهبان صدا، قالب‌های WAV، تشخیص کرش) + `MapModeTest` (محاسبات رزولوشن) — همه PASS.
 
 📖 [docs/06-build-from-source.md](docs/06-build-from-source.md)
 

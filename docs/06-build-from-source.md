@@ -37,10 +37,10 @@ cd source
 ## تست‌ها
 
 ```bash
-# ۶۳ بررسی برای نگهبان صدا (WAV، هم‌قالب‌سازی، تشخیص کرش)
+# بررسی‌های نگهبان صدا (WAV، هم‌قالب‌سازی، تشخیص کرش)
 java -cp cls:<android.jar> org.stronghold.port.SpeechGuardTest <voice_fa_dir> <english_speech_dir>
 
-# ۱۱ بررسی برای محاسبات رزولوشن
+# بررسی‌های محاسبات رزولوشن
 java -cp cls org.stronghold.port.MapModeTest
 ```
 
