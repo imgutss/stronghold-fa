@@ -77,16 +77,18 @@ APK را دانلود و باز کن. اگر اندروید هشدار داد، 
 ZIP را در حافظهٔ گوشی اکسترکت کن. داخلش یک پوشه به نام `Stronghold Extreme HD` هست؛ **محتوای داخل آن پوشه** باید این‌جا بنشیند:
 
 ```
-/sdcard/Stronghold/game/
-├── cr_fa.tex          متن فارسی
-├── fx/                صداها
-├── maps/              نقشه‌ها
-└── ...
+/sdcard/Stronghold/
+└── game/
+    ├── cr_fa.tex
+    ├── cr_fa_fun.tex
+    ├── fx/
+    ├── maps/
+    └── ...
 ```
 
 نکته‌های مهم:
 
-- مسیر دقیقاً `Stronghold/game` باشد، نه `Android/data` و نه داخل `Download/Stronghold Extreme HD/game`.
+- مسیر دقیقاً `Stronghold/game` باشد — نه داخل `Android/data` و نه یک پوشهٔ اضافه داخل `Download`.
 - یک لایه پوشهٔ اضافه، شایع‌ترین دلیل «بازی بالا نمی‌آید» است.
 - حدود ۱٫۵ گیگابایت فضای خالی لازم است (دیتا + فایل‌های موقت اکسترکت).
 
@@ -169,7 +171,8 @@ ZIP را در حافظهٔ گوشی اکسترکت کن. داخلش یک پوش�
 <p align="center"><b>رابط بازی با ترجمهٔ کامل</b></p>
 <div align="center"><img src="screenshots/ingame-hud.jpg" width="100%" alt="HUD فارسی"></div>
 
-<div align="center"><img src="screenshots/ingame-maps.jpg" width="100%" alt="انتخاب نقشه"></div>
+<p align="center"><b>چندنفرهٔ LAN — ساخت اتاق و پیوستن</b></p>
+<div align="center"><img src="screenshots/multiplayer-lan.jpg" width="100%" alt="چندنفرهٔ LAN"></div>
 
 <p align="center"><b>لانچر فارسی</b></p>
 <div align="center"><img src="screenshots/launcher-persian.jpg" width="49%" alt="لانچر"> <img src="screenshots/launcher-cards.jpg" width="49%" alt="کارت‌های لانچر"></div>
@@ -229,7 +232,13 @@ cd source
 ./build.sh
 ```
 
-پیش‌نیازها: **JDK 21**، **apktool 3.0.3**، **Android build-tools 35**، **platform 35**، **Python 3.10+**.
+پیش‌نیازها:
+
+- **JDK 21**
+- **apktool 3.0.3**
+- **Android build-tools 35**
+- **platform 35**
+- **Python 3.10+**
 
 کد لانچر، نگهبان صدا، نصب‌کنندهٔ دوبله و تست‌ها در پوشهٔ [`source/`](source) است. برای امضا کردن APK باید کی‌استور خودت را در `build.sh` بگذاری. تست‌ها:
 
