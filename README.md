@@ -4,10 +4,6 @@
 
 **نسخهٔ فارسی Stronghold برای اندروید — لانچر فارسی، متن و فونت فارسی، دوبلهٔ کامل، ۳ نقشه و چندنفره**
 
-[![Release](https://img.shields.io/github/v/release/imgutss/stronghold-fa?style=for-the-badge&color=D4A24C&label=download)](https://github.com/imgutss/stronghold-fa/releases/latest)
-[![Android](https://img.shields.io/badge/Android-9%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/imgutss/stronghold-fa/releases/latest)
-[![Language](https://img.shields.io/badge/فارسی-کامل-D4A24C?style=for-the-badge)](#)
-
 **[⬇️ دانلود APK](https://github.com/imgutss/stronghold-fa/releases/latest/download/Stronghold-FA-1.0.0.apk) · [🗂 دانلود دیتای بازی](https://github.com/imgutss/stronghold-fa/releases/latest/download/Stronghold-Data-1.0.0.zip) · [📄 تغییرات](CHANGELOG.md)**
 
 </div>
@@ -16,9 +12,9 @@
 
 ## این چیه؟
 
-لانچر فارسی + بستهٔ کامل فارسی‌سازی برای Stronghold اندروید. کد بازی دست‌نخورده است؛ همهٔ فارسی‌سازی از لانچر و فایل‌های `.tex` / `.map` / `.wav` اعمال می‌شود.
+لانچر فارسی + فارسی‌سازی کامل Stronghold برای اندروید (اندروید ۹ به بالا). کد بازی دست‌نخورده است؛ همه‌چیز از لانچر و فایل‌های `.tex` / `.map` / `.wav` اعمال می‌شود.
 
-**شامل:** لانچر راست‌به‌چپ · ترجمهٔ کامل متن و منوها · دیالوگ‌های طنز (اختیاری) · ۱۰ صدای فارسی + نصب دوبلهٔ کامل · ۳ نقشهٔ جدید · چندنفرهٔ LAN تا ۸ نفر · هم‌قالب‌سازی خودکار صدا و گزارش خطا.
+**شامل:** لانچر راست‌به‌چپ · ترجمهٔ کامل متن و منوها · دیالوگ‌های طنز (اختیاری) · ۱۰ صدای فارسی + نصب دوبلهٔ کامل · ۳ نقشهٔ جدید · چندنفرهٔ LAN تا ۸ نفر · گزارش خطای فارسی.
 
 ---
 
