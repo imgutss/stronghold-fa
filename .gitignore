@@ -1,0 +1,28 @@
+# ساخت
+build/
+out/
+*.apk
+*.apk.idsig
+*.dex
+*.class
+cls/
+mini/
+
+# کلیدها و رمزها — هرگز کامیت نشوند
+*.jks
+*.keystore
+*.p12
+*.pem
+*.key
+passwords.txt
+
+# سیستم
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+
+# ابزار
+__pycache__/
+*.pyc
