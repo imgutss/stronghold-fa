@@ -48,7 +48,7 @@
 
 هر سه فایل روی همین ریپو (بخش Releases) میزبانی می‌شوند — بدون لینک واسطه.
 
-**۱. لانچر** — [Stronghold-FA-1.0.0.apk](https://github.com/imgutss/stronghold-fa/releases/latest/download/Stronghold-FA-1.0.0.apk) · ۵۷ مگابایت
+**۱. لانچر** — [Stronghold-FA-1.0.0.apk](https://github.com/imgutss/stronghold-fa/releases/latest/download/Stronghold-FA-1.0.0.apk) · نسخهٔ ۱٫۰٫۰ · ۵۷ مگابایت
 لانچر فارسی + بسته‌های فارسی‌سازی + نقشه‌ها. این تنها فایلی است که نصب می‌شود.
 
 **۲. دیتای بازی** — [Stronghold-Data-1.0.0.zip](https://github.com/imgutss/stronghold-fa/releases/latest/download/Stronghold-Data-1.0.0.zip) · ۶۴۱ مگابایت
