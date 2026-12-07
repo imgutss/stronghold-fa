@@ -15,7 +15,8 @@
 ## ساخت
 
 ```bash
-cd stronghold-src
+cd source
+# build.sh مسیرهای ابزار را از /tmp/tools می‌خواند؛ اگر جای دیگری است، بالای فایل اصلاحش کن
 ./build.sh
 ```
 

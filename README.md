@@ -219,14 +219,14 @@ e5c7349104a4534c249d01a8347a2662609d4903561a5d79211c7cbcd84bcf79  Stronghold-FA-
 
 ```bash
 # پیش‌نیازها: JDK 21، apktool 3.0.3، Android build-tools 35، platform 35
-cd stronghold-src
+cd source
 ./build.sh          # پچ‌ها، javac، d8، apktool b، zipalign، apksigner
 ```
 
 ساختار پروژه:
 
 ```
-stronghold-src/
+source/
 ├── src/org/stronghold/port/     کد جاوا (لانچر، نگهبان صدا، نصب دوبله، ابزار نقشه)
 ├── smali-v3/                    اسنپ‌شات smali بازی (دست‌نخورده)
 ├── test/org/stronghold/port/    ۷۴ تست JVM (صدا + نقشه)
